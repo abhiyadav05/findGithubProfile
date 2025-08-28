@@ -6,38 +6,77 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Tailwind Test</title>
   <link href="./src/output.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
   <script src="https://cdn.tailwindcss.com"></script>
 </head>
 
-<body class="bg-gray-900 min-h-screen">
+<body class="bg-gray-900 min-h-screen my-flex">
 
-  <div class="container my-10 flex items-center justify-center flex-col">
-    <div>
+  <div class="container flex justify-center items-center flex-col">
+    <div class="my-5">
       <h1 class="text-3xl font-bold text-blue-400 text">
         🎉 Find Detail OF GitHub Users!
       </h1>
     </div>
-    <div class="my-3 relative flex items-center ">
-      <!-- Search Icon -->
-      <svg class="absolute left-3 w-5 h-5 text-gray-400" xmlns="http://www.w3.org/2000/svg" fill="none"
-        viewBox="0 0 24 24" stroke="currentColor">
-        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-          d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 1110.5 3a7.5 7.5 0 016.15 13.65z" />
-      </svg>
-
+    <div class=" relative flex items-center ">
       <!-- Input -->
-      <input type="text" placeholder="Search..."
+      <input id="user-name" type="text" placeholder="Search..."
         class="w-full pl-10 pr-4 py-2 text-gray-700 bg-white border rounded-2xl shadow-sm focus:ring-2 focus:ring-blue-500 focus:outline-none" />
-
-     
     </div>
     <div id="button w-full">
-       <!-- Button -->
-      <button class=" my-3 px-3 py-1 bg-blue-500 text-white text-lg rounded-xl hover:bg-blue-600 transition">
+      <!-- Button -->
+      <button
+        class=" search h-[40px] w-[200px] my-2 px-5 py-1 bg-blue-500 text-white text-2xl rounded-xl hover:bg-blue-600 transition">
         Search
       </button>
     </div>
+
+    <!-- This section is user detail -->
+
+    <div class="user-detail my-3">
+      <div class="max-w-sm mx-auto bg-white shadow-lg rounded-2xl p-6 flex flex-col items-center space-y-4">
+        <!-- Profile Image -->
+        <img src="https://avatars.githubusercontent.com/u/9919?v=4" alt="User Avatar"
+          id="avatar" class="w-24 h-24 rounded-full border-4 border-blue-500" />
+
+        <!-- Name + Username -->
+        <div class="text-center">
+          <h2 id="user-name" class="text-xl font-semibold text-gray-800">Abhishek Yadav</h2>
+          <p id="github-name" class="text-sm text-gray-500">@abhishek-github</p>
+        </div>
+
+        <!-- Bio -->
+        <p id="decription" class="text-center text-gray-600 text-sm">
+          Passionate CSE student | AI & Web Dev Enthusiast 🚀
+        </p>
+
+        <!-- GitHub Stats -->
+        <div class="grid grid-cols-3 gap-4 text-center">
+          <div id="repos">
+            <p class="font-bold text-gray-800">120</p>
+            <p class="text-xs text-gray-500">Repos</p>
+          </div>
+          <div id="followers">
+            <p class="font-bold text-gray-800">300</p>
+            <p class="text-xs text-gray-500">Followers</p>
+          </div>
+          <div id="following">
+            <p class="font-bold text-gray-800">180</p>
+            <p class="text-xs text-gray-500">Following</p>
+          </div>
+        </div>
+
+        <!-- GitHub Link -->
+        <a href="https://github.com/abhishek-github" target="_blank"
+          id="github-link" class="mt-4 inline-block bg-blue-500 hover:bg-blue-600 text-white text-sm px-4 py-2 rounded-lg shadow">
+          View GitHub
+        </a>
+      </div>
+
+    </div>
   </div>
+
+
 </body>
 <script src="./script.js"></script>
 

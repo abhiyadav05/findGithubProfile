@@ -1,0 +1,11 @@
+.my-flex{
+    display: flex;
+    justify-content: center;
+    height: 100%;
+    width: 100%;
+    align-items: center;
+}
+
+.user-detail{
+    /* display: none; */
+}
