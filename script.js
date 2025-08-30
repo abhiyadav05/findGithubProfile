@@ -11,7 +11,8 @@ let userRepos=document.querySelector("#repos");
 let userFollowers=document.querySelector("#followers");
 let userFollowing=document.querySelector("#following");
 let userGithubLink=document.querySelector("#github-link");
-
+let toggle=document.querySelector("#toggle");
+toggle.style.display="none";
 
 const repoUrl="https://api.github.com/users/<username>/repos";
 
@@ -54,4 +55,6 @@ searchBtn.onclick = async () => {
   userFollowers.firstElementChild.innerHTML=detail.follower;
   userFollowing.firstElementChild.innerText=detail.following;
   userGithubLink.href=detail.profileLink;
+  toggle.style.display="block";
+  toggle.classList="transition-transform duration-500 ease-out "
 };
